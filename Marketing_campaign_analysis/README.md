@@ -25,9 +25,9 @@ Tools & Technologies
 
 Microsoft Power BI Desktop
 
-Power Query (if applicable)
+Power Query
 
-DAX (if applicable)
+DAX 
 
 Dashboard Sections
 
